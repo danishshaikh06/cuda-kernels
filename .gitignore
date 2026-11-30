@@ -37,3 +37,6 @@ cmake-build-*/
 # IDE files
 .vscode/
 
+# random files
+torch.compile documentation.url
+
